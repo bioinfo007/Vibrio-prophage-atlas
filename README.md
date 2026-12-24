@@ -24,9 +24,6 @@ Vibrio-prophage-atlas/
 ### Consensus_prediction
 Script for consensus prophage derivation from prophage prediction (using tools: VIBRANT and geNomad), and provides consensus phage sequences for CheckV-based trimming of host contamination and quality assessment.
 
-### phage_diversity_assessment
-Scripts for alpha/beta diversity analysis of prophage repertoires across host species and isolation sources (Kruskal-Wallis tests, PERMANOVA, betadisper, PCoA, and balanced subsampling robustness checks).
-
 ### Host_range_prediction
 Scripts for reconstructing historical host associations from CRISPR spacer-protospacer matches:
 - `01_filter_true_matches.py` — filters raw spacer-vs-prophage BLAST hits to high-confidence true matches (zero mismatches, zero gaps, near-full-length alignment), maps hits to vOTU clusters, flags self-targeting, and summarizes vOTU-level host range from cross-genome hits.
