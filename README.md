@@ -13,7 +13,6 @@ Predicted prophage sequences and associated metadata are archived separately on 
 ```
 Vibrio-prophage-atlas/
 ├── Consensus_prediction/          # Prophage prediction and consensus boundary calling
-├── phage_diversity_assessment/    # vOTU clustering, taxonomic assignment, alpha/beta diversity analysis
 ├── Host_range_prediction/         # CRISPR spacer-based host range reconstruction
 ├── Functional_gene_association/   # Metabolic, resistance, and virulence cargo annotation
 ├── Lysis_cassette_association/    # Lysis-module architecture and lineage classification
