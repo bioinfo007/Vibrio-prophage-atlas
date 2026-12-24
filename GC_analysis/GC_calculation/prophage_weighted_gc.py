@@ -17,6 +17,7 @@ Arguments:
 
 Output CSV columns:
     prophage_id, biosample_id, genome_id, prophage_gc, host_gc
+    Author: AQIB JAVAID
 """
 
 import argparse
