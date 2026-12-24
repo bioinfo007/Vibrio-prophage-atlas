@@ -1,13 +1,10 @@
 #!/usr/bin/env Rscript
 # =================================================================
-# SCRIPT 1 of 2: PROPHAGE BURDEN -- CALCULATION
+# PROPHAGE BURDEN -- CALCULATION
 # =================================================================
 # Reads raw genome and prophage files, computes genome-level and
 # species-level prophage burden (both COUNT-based and DNA-based
 # metrics), and writes two clean intermediate CSVs.
-#
-# This script does NOT make any figures. Run prophage_burden_figures.R
-# afterward, pointed at the two CSVs this script produces.
 #
 # ---------- OUTPUTS ----------
 #   genome_level_burden.csv   -- one row per genome
@@ -35,6 +32,7 @@
 # If your real files use different column names, rename them in your CSVs
 # before running this script -- the script intentionally does NOT guess
 # at alternate column names, to avoid silent mis-joins.
+#Author: AQIB JAVAID
 # ---------- CONFIG ----------
 genome_info_file <- "host_metadata.csv"
 prophage_file     <- "prophage_data_deduplicated.csv"
