@@ -1,8 +1,8 @@
 #!/usr/bin/env Rscript
 # =================================================================
-# SCRIPT 2 of 2: PROPHAGE BURDEN -- FIGURES
+# PROPHAGE BURDEN -- Plots
 # =================================================================
-# Reads the two intermediate CSVs produced by prophage_burden_calculate.R
+# Reads the two intermediate CSVs produced by burden_deduplictaed_phages.R
 # and produces all figures, the genome-size regression table, and a
 # text summary for Results writing. Does NOT touch the raw input files.
 #
@@ -30,6 +30,7 @@
 #       per model and a linear-vs-quadratic model comparison (F-test).
 #     prophage_burden_summary.txt
 #       Plain-language summary for Results writing.
+#Author: AQIB JAVAID
 #
 # ---------- REQUIRED INPUT FILES ----------
 genome_level_file  <- "genome_level_burden.csv"
