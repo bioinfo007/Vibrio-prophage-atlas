@@ -4,7 +4,7 @@ Code and analysis pipelines for a reference-independent, genus-scale survey of d
 
 ## Overview
 
-This repository accompanies the study *"Genomic catalogue of Vibrio prophages reveals expanded viral diversity and convergent retroelement-associated host-range breadth"*, in which 3,916 dsDNA Caudoviricetes prophage sequences were recovered from 6,541 public *Vibrio* genome assemblies and clustered into 1,087 viral operational taxonomic units (vOTUs). The scripts here cover the full analysis pipeline, from prophage prediction through host-range reconstruction, DGR/lysis-module characterization, and functional cargo annotation.
+This repository accompanies the study *"Genomic catalogue of tailed Vibrio prophages reveals expanded viral diversity and diversity-generating retroelements associated with host-range breadth"*, in which 3,916 dsDNA Caudoviricetes prophage sequences were recovered from 6,541 public *Vibrio* genome assemblies and clustered into 1,087 viral operational taxonomic units (vOTUs). The scripts here cover the full analysis pipeline, from prophage prediction through host-range reconstruction, DGR/lysis-module characterization, and functional cargo annotation.
 
 Predicted prophage sequences and associated metadata are archived separately on Zenodo (DOI: *10.5281/zenodo.22844791*); this repository contains only the analysis code.
 
