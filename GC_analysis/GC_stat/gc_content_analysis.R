@@ -1,10 +1,11 @@
 #!/usr/bin/env Rscript
 # =============================================================================
-# Prophage vs host GC content -- revised for reviewer comment on Line 295
+# Prophage vs host GC content
 #   (1) data are PAIRED (each prophage has one host)  -> paired tests, not rank-sum
 #   (2) prophages are NESTED in host genomes (pseudoreplication) -> collapse to
 #       genome level and/or fit a mixed model with host genome (+ species) as random effect
 # Requires: ggplot2 dplyr readr lme4 lmerTest   (optional: emmeans, svglite)
+# Author: AQIB JAVAID
 # =============================================================================
 suppressPackageStartupMessages({
   library(ggplot2); library(dplyr); library(readr)
