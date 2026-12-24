@@ -14,6 +14,7 @@ Outputs:
     category_lm_pvalues.csv                     - per-category linear model p-value for
                                                    host_range_class effect, controlling for taxonomy
     category_hostrange_barplot.png/.pdf         - grouped bar plot
+    Author: AQIB JAVAID
 """
 
 import pandas as pd
