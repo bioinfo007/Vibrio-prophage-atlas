@@ -4,7 +4,7 @@ prophage_seq_consensus.py
 ============================
 Consensus prophage pipeline.
 
-ALGORITHM----AQIB JAVAID
+Author: AQIB JAVAID
 ----------
 For each contig:
 
