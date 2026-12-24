@@ -13,6 +13,8 @@ Predicted prophage sequences and associated metadata are archived separately on 
 ```
 Vibrio-prophage-atlas/
 ├── Consensus_prediction/          # Prophage prediction and consensus boundary calling
+├── GC_analysis/GC_calculation/    # Calculate weighted GC percentage
+     ├── GC_analysis/GC_stat/      # Calculate stats of GC content for each prophage-host pair
 ├── Host_range_prediction/         # CRISPR spacer-based host range reconstruction
 ├── Functional_gene_association/   # Metabolic, resistance, and virulence cargo annotation
 ├── Lysis_cassette_association/    # Lysis-module architecture and lineage classification
@@ -22,6 +24,9 @@ Vibrio-prophage-atlas/
 
 ### Consensus_prediction
 Script for consensus prophage derivation from prophage prediction (using tools: VIBRANT and geNomad), and provides consensus phage sequences for CheckV-based trimming of host contamination and quality assessment.
+
+### GC content analysis
+Scripts to calculate GC percentage for each prophage-Host genome pair and plots
 
 ### Host_range_prediction
 Scripts for reconstructing historical host associations from CRISPR spacer-protospacer matches:
