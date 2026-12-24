@@ -46,6 +46,7 @@ Outputs:
                                                cassette by Family_subfamily,
                                                for each taxon with internal
                                                variation
+Author: AQIB JAVAID
 """
 
 import sys
